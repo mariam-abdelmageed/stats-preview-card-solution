@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: hsl(233, 47%, 7%);
+    display: grid;
+    min-height: 100vh;
+    font-size: 15px;
+    place-content: center;
+}
+
+.container{
+  background:hsl(244, 37%, 16%);
+  border-radius: 15px;
+  
+}
+.insight {
+    color:hsl(277, 64%, 61%);
+}
+
+.image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+h1 {
+    font-family: "inter", sans-serif;
+    color:hsl(0, 0%, 100%) ;
+}
+
+.description {
+    color: hsla(0, 0%, 100%, 0.75);
+    font-family: "Lexend Deca", sans-serif;
+}
+
+.stat {
+    color:hsla(0, 0%, 100%, 0.6);
+}
+
+.attribution { font-size: 11px; text-align: center; color: white;}
+.attribution a { color: white; }
