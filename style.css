@@ -1,45 +1,110 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    background: hsl(233, 47%, 7%);
-    display: grid;
-    min-height: 100vh;
-    font-size: 15px;
-    place-content: center;
+  font-family: 'Inter', sans-serif;
+  background-color: hsl(233, 47%, 7%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
 }
 
-.container{
-  background:hsl(244, 37%, 16%);
-  border-radius: 15px;
-  
-}
-.insight {
-    color:hsl(277, 64%, 61%);
+.container {
+  display: flex;
+  max-width: 1000px;
+  background-color: hsl(244, 38%, 16%);
+  border-radius: 10px;
+  overflow: hidden;
 }
 
-.image {
-    width: 100%;
-    height: auto;
-    display: block;
+.card {
+  flex: 1;
+  padding: 3rem;
 }
 
 h1 {
-    font-family: "inter", sans-serif;
-    color:hsl(0, 0%, 100%) ;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.insight {
+  color: hsl(277, 64%, 61%);
 }
 
 .description {
-    color: hsla(0, 0%, 100%, 0.75);
-    font-family: "Lexend Deca", sans-serif;
+  color: hsla(0, 0%, 100%, 0.75);
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
 }
 
-.stat {
-    color:hsla(0, 0%, 100%, 0.6);
+.stats-container {
+  display: flex;
+  justify-content: space-between;
 }
 
-.attribution { font-size: 11px; text-align: center; color: white;}
-.attribution a { color: white; }
+.stat .number {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.stat .topic {
+  font-family: 'Lexend Deca', sans-serif;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: hsla(0, 0%, 100%, 0.6);
+  margin-top: 0.3rem;
+}
+
+.image-container {
+  flex: 1;
+  position: relative;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Overlay effect */
+.image-container::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: hsla(277, 64%, 61%, 0.6);
+}
+
+/* Attribution */
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  margin-top: 1rem;
+  color: hsla(0, 0%, 100%, 0.6);
+}
+
+.attribution a {
+  color: hsl(277, 64%, 61%);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .stats-container {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
